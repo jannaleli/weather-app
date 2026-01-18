@@ -1,13 +1,13 @@
 //
-//  FaireWeatherAppUITestsLaunchTests.swift
-//  FaireWeatherAppUITests
+//  WeatherUITestsLaunchTests.swift
+//  WeatherUITests
 //
 //  Created by Jann Aleli Zaplan on 2026-01-17.
 //
 
 import XCTest
 
-final class FaireWeatherAppUITestsLaunchTests: XCTestCase {
+final class WeatherUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true

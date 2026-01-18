@@ -24,25 +24,25 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		AB18AF492F1C2CD400732094 /* FaireWeatherApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FaireWeatherApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		AB18AF582F1C2CD600732094 /* FaireWeatherAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FaireWeatherAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		AB18AF622F1C2CD600732094 /* FaireWeatherAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FaireWeatherAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB18AF492F1C2CD400732094 /* WeatherApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB18AF582F1C2CD600732094 /* WeatherAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB18AF622F1C2CD600732094 /* WeatherAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		AB18AF4B2F1C2CD400732094 /* FaireWeatherApp */ = {
+		AB18AF4B2F1C2CD400732094 /* WeatherApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FaireWeatherApp;
+			path = WeatherApp;
 			sourceTree = "<group>";
 		};
-		AB18AF5B2F1C2CD600732094 /* FaireWeatherAppTests */ = {
+		AB18AF5B2F1C2CD600732094 /* WeatherAppTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FaireWeatherAppTests;
+			path = WeatherAppTests;
 			sourceTree = "<group>";
 		};
-		AB18AF652F1C2CD600732094 /* FaireWeatherAppUITests */ = {
+		AB18AF652F1C2CD600732094 /* WeatherAppUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FaireWeatherAppUITests;
+			path = WeatherAppUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +75,9 @@
 		AB18AF402F1C2CD400732094 = {
 			isa = PBXGroup;
 			children = (
-				AB18AF4B2F1C2CD400732094 /* FaireWeatherApp */,
-				AB18AF5B2F1C2CD600732094 /* FaireWeatherAppTests */,
-				AB18AF652F1C2CD600732094 /* FaireWeatherAppUITests */,
+				AB18AF4B2F1C2CD400732094 /* WeatherApp */,
+				AB18AF5B2F1C2CD600732094 /* WeatherAppTests */,
+				AB18AF652F1C2CD600732094 /* WeatherAppUITests */,
 				AB18AF4A2F1C2CD400732094 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,9 +85,9 @@
 		AB18AF4A2F1C2CD400732094 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AB18AF492F1C2CD400732094 /* FaireWeatherApp.app */,
-				AB18AF582F1C2CD600732094 /* FaireWeatherAppTests.xctest */,
-				AB18AF622F1C2CD600732094 /* FaireWeatherAppUITests.xctest */,
+				AB18AF492F1C2CD400732094 /* WeatherApp.app */,
+				AB18AF582F1C2CD600732094 /* WeatherAppTests.xctest */,
+				AB18AF622F1C2CD600732094 /* WeatherAppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AB18AF482F1C2CD400732094 /* FaireWeatherApp */ = {
+		AB18AF482F1C2CD400732094 /* WeatherApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AB18AF6C2F1C2CD600732094 /* Build configuration list for PBXNativeTarget "FaireWeatherApp" */;
+			buildConfigurationList = AB18AF6C2F1C2CD600732094 /* Build configuration list for PBXNativeTarget "WeatherApp" */;
 			buildPhases = (
 				AB18AF452F1C2CD400732094 /* Sources */,
 				AB18AF462F1C2CD400732094 /* Frameworks */,
@@ -108,18 +108,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				AB18AF4B2F1C2CD400732094 /* FaireWeatherApp */,
+				AB18AF4B2F1C2CD400732094 /* WeatherApp */,
 			);
-			name = FaireWeatherApp;
+			name = WeatherApp;
 			packageProductDependencies = (
 			);
 			productName = FaireWeatherApp;
-			productReference = AB18AF492F1C2CD400732094 /* FaireWeatherApp.app */;
+			productReference = AB18AF492F1C2CD400732094 /* WeatherApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		AB18AF572F1C2CD600732094 /* FaireWeatherAppTests */ = {
+		AB18AF572F1C2CD600732094 /* WeatherAppTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AB18AF6F2F1C2CD600732094 /* Build configuration list for PBXNativeTarget "FaireWeatherAppTests" */;
+			buildConfigurationList = AB18AF6F2F1C2CD600732094 /* Build configuration list for PBXNativeTarget "WeatherAppTests" */;
 			buildPhases = (
 				AB18AF542F1C2CD600732094 /* Sources */,
 				AB18AF552F1C2CD600732094 /* Frameworks */,
@@ -131,18 +131,18 @@
 				AB18AF5A2F1C2CD600732094 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				AB18AF5B2F1C2CD600732094 /* FaireWeatherAppTests */,
+				AB18AF5B2F1C2CD600732094 /* WeatherAppTests */,
 			);
-			name = FaireWeatherAppTests;
+			name = WeatherAppTests;
 			packageProductDependencies = (
 			);
 			productName = FaireWeatherAppTests;
-			productReference = AB18AF582F1C2CD600732094 /* FaireWeatherAppTests.xctest */;
+			productReference = AB18AF582F1C2CD600732094 /* WeatherAppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		AB18AF612F1C2CD600732094 /* FaireWeatherAppUITests */ = {
+		AB18AF612F1C2CD600732094 /* WeatherAppUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AB18AF722F1C2CD600732094 /* Build configuration list for PBXNativeTarget "FaireWeatherAppUITests" */;
+			buildConfigurationList = AB18AF722F1C2CD600732094 /* Build configuration list for PBXNativeTarget "WeatherAppUITests" */;
 			buildPhases = (
 				AB18AF5E2F1C2CD600732094 /* Sources */,
 				AB18AF5F2F1C2CD600732094 /* Frameworks */,
@@ -154,13 +154,13 @@
 				AB18AF642F1C2CD600732094 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				AB18AF652F1C2CD600732094 /* FaireWeatherAppUITests */,
+				AB18AF652F1C2CD600732094 /* WeatherAppUITests */,
 			);
-			name = FaireWeatherAppUITests;
+			name = WeatherAppUITests;
 			packageProductDependencies = (
 			);
 			productName = FaireWeatherAppUITests;
-			productReference = AB18AF622F1C2CD600732094 /* FaireWeatherAppUITests.xctest */;
+			productReference = AB18AF622F1C2CD600732094 /* WeatherAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = AB18AF442F1C2CD400732094 /* Build configuration list for PBXProject "FaireWeatherApp" */;
+			buildConfigurationList = AB18AF442F1C2CD400732094 /* Build configuration list for PBXProject "WeatherApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AB18AF482F1C2CD400732094 /* FaireWeatherApp */,
-				AB18AF572F1C2CD600732094 /* FaireWeatherAppTests */,
-				AB18AF612F1C2CD600732094 /* FaireWeatherAppUITests */,
+				AB18AF482F1C2CD400732094 /* WeatherApp */,
+				AB18AF572F1C2CD600732094 /* WeatherAppTests */,
+				AB18AF612F1C2CD600732094 /* WeatherAppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		AB18AF5A2F1C2CD600732094 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = AB18AF482F1C2CD400732094 /* FaireWeatherApp */;
+			target = AB18AF482F1C2CD400732094 /* WeatherApp */;
 			targetProxy = AB18AF592F1C2CD600732094 /* PBXContainerItemProxy */;
 		};
 		AB18AF642F1C2CD600732094 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = AB18AF482F1C2CD400732094 /* FaireWeatherApp */;
+			target = AB18AF482F1C2CD400732094 /* WeatherApp */;
 			targetProxy = AB18AF632F1C2CD600732094 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -467,7 +467,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FaireWeatherApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FaireWeatherApp";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherApp";
 			};
 			name = Debug;
 		};
@@ -488,7 +488,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FaireWeatherApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FaireWeatherApp";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherApp";
 			};
 			name = Release;
 		};
@@ -533,7 +533,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AB18AF442F1C2CD400732094 /* Build configuration list for PBXProject "FaireWeatherApp" */ = {
+		AB18AF442F1C2CD400732094 /* Build configuration list for PBXProject "WeatherApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AB18AF6A2F1C2CD600732094 /* Debug */,
@@ -542,7 +542,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AB18AF6C2F1C2CD600732094 /* Build configuration list for PBXNativeTarget "FaireWeatherApp" */ = {
+		AB18AF6C2F1C2CD600732094 /* Build configuration list for PBXNativeTarget "WeatherApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AB18AF6D2F1C2CD600732094 /* Debug */,
@@ -551,7 +551,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AB18AF6F2F1C2CD600732094 /* Build configuration list for PBXNativeTarget "FaireWeatherAppTests" */ = {
+		AB18AF6F2F1C2CD600732094 /* Build configuration list for PBXNativeTarget "WeatherAppTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AB18AF702F1C2CD600732094 /* Debug */,
@@ -560,7 +560,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AB18AF722F1C2CD600732094 /* Build configuration list for PBXNativeTarget "FaireWeatherAppUITests" */ = {
+		AB18AF722F1C2CD600732094 /* Build configuration list for PBXNativeTarget "WeatherAppUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AB18AF732F1C2CD600732094 /* Debug */,
